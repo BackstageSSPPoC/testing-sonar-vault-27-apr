@@ -1,0 +1,18 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: testing-sonar-vault-27-apr
+  description: Node app that displays time - named testing-sonar-vault-27-apr
+  annotations:
+    github.com/project-slug: BackstageSSPPoC/testing-sonar-vault-27-apr
+    backstage.io/techdocs-ref: dir:.
+    jenkins.io/job-full-name: Backstage_SSP_PoC/testing-sonar-vault-27-apr/main
+    argocd/app-name: testing-sonar-vault-27-apr
+    backstage.io/kubernetes-id: testing-sonar-vault-27-apr
+    backstage.io/kubernetes-namespace: default
+    sonarqube.org/project-key: testing-sonar-vault-27-apr
+
+spec:
+  type: service
+  owner: development
+  lifecycle: experimental
