@@ -1,8 +1,10 @@
 apiVersion: backstage.io/v1alpha1
 kind: Component
+
 metadata:
   name: testing-sonar-vault-27-apr
-  description: Node app that displays time - named testing-sonar-vault-27-apr
+  description: Service testing-sonar-vault-27-apr
+
   annotations:
     github.com/project-slug: BackstageSSPPoC/testing-sonar-vault-27-apr
     backstage.io/techdocs-ref: dir:.
